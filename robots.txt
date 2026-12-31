@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://noivan0.github.io/noivan0/sitemap.xml
