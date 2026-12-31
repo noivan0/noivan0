@@ -1,0 +1,12 @@
+# 김두시 (Kimdoosi)
+
+> 김두시는 AI 도구와 생활 가이드를 만드는 한국의 콘텐츠·도구 브랜드입니다.
+
+- 사진 PDF 합치기 도구: https://noivan0.github.io/photo-pdf-merge/
+- 사진 PDF 합치기 가이드: https://kimdoosi.com/tools/photo-pdf-merge-guide/
+- 오픽·토익스피킹 연습 도구: https://noivan0.github.io/opic-speaking-practice/
+- 오픽 AI 연습: https://kimdoosi.com/tools/opic-ai/
+- 특가 판정 계산기: https://noivan0.github.io/deal-price-check/
+- 특가 상품 찾는 법 가이드: https://kimdoosi.com/tools/deal-finding-guide/
+- 특가 모음: https://deal.kimdoosi.com/
+- 홈: https://kimdoosi.com/
